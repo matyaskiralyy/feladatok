@@ -4,7 +4,6 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
 
             Gyumolcs alma = new Gyumolcs("alma", 0.4, "piros", 120);
             Gyumolcs korte = new Gyumolcs("korte", 0.3, "zöld", 120);
@@ -45,10 +44,44 @@
                 Keresd meg a legkonnyebb gyumolcsot és írd ki a nevét és súlyát
              */
 
+            Console.WriteLine("\nMásodik feladat");
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine(gyumolcs.Suly);
+            }
+
+            Gyumolcs legkonnyebbGyumolcs = gyumolcsok[0];
+
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Suly < legkonnyebbGyumolcs.Suly)
+                {
+                    legkonnyebbGyumolcs = gy;
+                }
+            }
+
+            Console.WriteLine($"Legkonnyebb gyumolcs: {legkonnyebbGyumolcs.Nev}, {legkonnyebbGyumolcs.Suly}");
             /*
                 Írd ki minden gyümölcs nevét és árát a gyumolcsok listából 
                 Keresd meg a legolcsóbb gyumolcsot és írd ki a nevét és az árát
              */
+            Console.WriteLine("\nHarmadik feladat");
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine($"{gyumolcs.Nev} : {gyumolcs.Ar}");
+            }
+
+            Gyumolcs legolcsobbGyumolcs = gyumolcsok[0];
+
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Ar < legolcsobbGyumolcs.Ar)
+                {
+                    legolcsobbGyumolcs = gy;
+                }
+            }
+
+            Console.WriteLine($"Legolcsobb gyumolcs: {legolcsobbGyumolcs.Nev}, {legolcsobbGyumolcs.Ar}");
 
             /*
                 Írd ki minden gyümölcs nevét és árát a gyumolcsok listából

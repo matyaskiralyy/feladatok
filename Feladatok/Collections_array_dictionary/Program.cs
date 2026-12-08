@@ -68,6 +68,9 @@
             Console.WriteLine("1.8");
             Console.WriteLine($"Legnehezebb dino: {maxtomeg.Weight}kg, {maxtomeg.Name}");
 
+
+            Dictionary<int, int> VisitorsCount = new Dictionary<int, int>();
+
         }
     }
 }
